@@ -1,2 +1,3 @@
 my first line of the file
-new line added 
+new line added
+new line added dev-manju 
